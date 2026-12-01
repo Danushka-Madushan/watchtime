@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt28069611",
+    "title": "Star Wars: Starfighter",
+    "year": "2027",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWFkM2JmMDktNWEyNS00NGRkLTk3NDMtMzA5YjQyMTM0NWI5XkEyXkFqcGc@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-12-01"
+  },
+  {
     "id": "tt4649466",
     "title": "Kingsman: The Golden Circle",
     "year": "2017",
