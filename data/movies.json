@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt1190634",
+    "title": "The Boys",
+    "year": "2019–2026",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjU4OWNiYzQtMzc1NS00NjZlLTgyYTctZWY4ZmEzMTkxYjA4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "watched": false,
+    "added": "2026-12-01"
+  },
+  {
     "id": "tt28069611",
     "title": "Star Wars: Starfighter",
     "year": "2027",
