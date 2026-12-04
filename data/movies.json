@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt0088247",
+    "title": "The Terminator",
+    "year": "1984",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmE0YzIxM2QtMGNlMi00MjRmLWE3MWMtOWQzMGVjMmU0YTFmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
     "id": "tt28674121",
     "title": "Salaar 2",
     "year": "2025",
