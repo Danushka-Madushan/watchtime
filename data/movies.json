@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt28674121",
+    "title": "Salaar 2",
+    "year": "2025",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWNjMWQ0MDQtMGFmNC00NTQ0LTkwYWItNDcxOTY0MTQyNzU5XkEyXkFqcGdeQXVyMTcxODI1Mzc1._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
     "id": "tt13927994",
     "title": "Salaar",
     "year": "2023",
