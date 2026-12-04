@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt0098321",
+    "title": "Terminator II",
+    "year": "1990",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDA4ZmQ5NDUtODg4Ni00YWVmLWJlODMtNGJiYTA2YTVlMjM1XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
     "id": "tt0364056",
     "title": "Terminator 3: Rise of the Machines",
     "year": "2003",
