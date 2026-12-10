@@ -1,5 +1,37 @@
 [
   {
+    "id": "tt0259685",
+    "title": "Tremors 3: Back to Perfection",
+    "year": "2001",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjg2MjNlMWEtZjMwZS00ZDc4LTkxNGQtOGRlMGI2ZDA5ZDRkXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt0114720",
+    "title": "Tremors II: Aftershocks",
+    "year": "1996",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWI0MjY1NjgtYzI0MS00Yzg4LWIyNzgtZmY4YmJmOTNjYTg4XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-12-10"
+  },
+  {
     "id": "tt0100814",
     "title": "Tremors",
     "year": "1990",
