@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt0106140",
+    "title": "Sonic the Hedgehog",
+    "year": "1993–1994",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzRiMGYyYTItMmRlMC00ZmE2LTk4OTEtOTJiOWM2OTBkNGYyXkEyXkFqcGc@._V1_SX300.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": false,
+    "added": "2026-12-11"
+  },
+  {
     "id": "tt18259086",
     "title": "Sonic the Hedgehog 3",
     "year": "2024",
