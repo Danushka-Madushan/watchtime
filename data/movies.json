@@ -1,5 +1,21 @@
 [
   {
+    "id": "tt2337576",
+    "title": "Scooby-Doo! WrestleMania Mystery",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjE3NzE1MDQ2Nl5BMl5BanBnXkFtZTgwNDMyNzE4MDE@._V1_SX300.jpg",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Mystery",
+      "Sport"
+    ],
+    "watched": false,
+    "added": "2026-12-11"
+  },
+  {
     "id": "tt0106140",
     "title": "Sonic the Hedgehog",
     "year": "1993–1994",
