@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt5180504",
+    "title": "The Witcher",
+    "year": "2019–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTQzMzNmMzUtODgwNS00YTdhLTg5N2MtOWU1YTc4YWY3NjRlXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-13"
+  },
+  {
     "id": "tt1916640",
     "title": "Alex Rider: Stormbreaker",
     "year": "2006",
