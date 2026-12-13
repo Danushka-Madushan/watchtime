@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt0313911",
+    "title": "Agent Cody Banks",
+    "year": "2003",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzMwMjc5NzUyNF5BMl5BanBnXkFtZTcwNjA5MDcyNA@@._V1_QL75_UX380_CR0,21,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": false,
+    "added": "2026-12-13"
+  },
+  {
     "id": "tt33204697",
     "title": "Secret Level",
     "year": "2024–",
