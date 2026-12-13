@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt6964748",
+    "title": "Alex Rider",
+    "year": "2020–2024",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTgxMWM1YTktNzgwMy00NWY5LTgzMzgtY2ZlYzkxMGUwZTUzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-13"
+  },
+  {
     "id": "tt0358349",
     "title": "Agent Cody Banks 2: Destination London",
     "year": "2004",
