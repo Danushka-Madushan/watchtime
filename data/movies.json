@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt5886046",
+    "title": "Escape Room",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjQ2NDMwMTY3MF5BMl5BanBnXkFtZTgwNDg5OTc1NjM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "watched": false,
+    "added": "2026-12-15"
+  },
+  {
     "id": "tt0434409",
     "title": "V for Vendetta",
     "year": "2006",
