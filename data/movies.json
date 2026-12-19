@@ -1,16 +1,4428 @@
 [
   {
-    "id": "tt3228774",
-    "title": "Cruella",
+    "id": "tt21357150",
+    "title": "Avengers: Doomsday",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-19"
+  },
+  {
+    "id": "tt3385516",
+    "title": "X-Men: Apocalypse",
+    "year": "2016",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjVhNWY3NjItNmZjOS00NTU3LWFiZTctNzdjNGM5Y2Y0MDUwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt0458525",
+    "title": "X-Men Origins: Wolverine",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjQwOGEzNjUtNDgwYS00NzUzLWJhZjAtNmFlNzY2YTQyOTllXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt0376994",
+    "title": "X-Men: The Last Stand",
+    "year": "2006",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMThmOWE3OWEtODJmNC00ZDEzLTk4MWUtNzEzM2RiNmJiZmU3XkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt1877832",
+    "title": "X-Men: Days of Future Past",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzNiYWE4NjMtMTU4OS00NmM4LWE4ZjAtYmE5OTA5NjkzODExXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt0290334",
+    "title": "X2: X-Men United",
+    "year": "2003",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDk0NjYxMzIzOF5BMl5BanBnXkFtZTYwMTc1MjU3._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt0120903",
+    "title": "X-Men",
+    "year": "2000",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzNjZjQwOTAtNWQ3NC00MmJlLThlZDEtZmUyMWQ3NmE4Y2Y5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt1270798",
+    "title": "X-Men: First Class",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTg5OTMxNzk4Nl5BMl5BanBnXkFtZTcwOTk1MjAwNQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt1483025",
+    "title": "Planet Hulk",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmFlNTNhNjktNDQ4NC00ZmVhLTg2NmYtOWExMmI0MzQ1ODFmL2ltYWdlL2ltYWdlXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_SX300.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt16366836",
+    "title": "Venom: The Last Dance",
+    "year": "2024",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDMyYWU4NzItZDY0MC00ODE2LTkyYTMtMzNkNDdmYmFhZDg0XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt7097896",
+    "title": "Venom: Let There Be Carnage",
     "year": "2021",
     "type": "movie",
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWY5MjljNjctZjhjZS00MWY0LTgwYzUtZTJiYTVmMmJkM2E0XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGIxMTU1MjItM2FmMi00YmFiLTgwNDMtMTczYmVjYTBhNGZhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt1270797",
+    "title": "Venom",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTYwMDg5MDItNjhmZi00NmVmLThjNWItMmNkMjVkMWRhNzI2XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt10954600",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "year": "2023",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMThkYWY5ZjQtYjJlMS00MDFmLWFkYzEtODEzZjg5YWFmMGY4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt5095030",
+    "title": "Ant-Man and the Wasp",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODVkY2ZmZTAtYzFhMi00YzZlLWE2YWMtMDBiYjY2OTU4ZWM0XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt0478970",
+    "title": "Ant-Man",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjM2NTQ5Mzc2M15BMl5BanBnXkFtZTgwNTcxMDI2NTE@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt1133985",
+    "title": "Green Lantern",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWVjZWJmZjEtMjgzZC00N2ZkLTk3Y2ItM2FkOGY3MjhlNzBmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-18"
+  },
+  {
+    "id": "tt0429493",
+    "title": "The A-Team",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc4ODc4NTQ1N15BMl5BanBnXkFtZTcwNDUxODUyMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "watched": true,
+    "added": "2026-12-15"
+  },
+  {
+    "id": "tt9844522",
+    "title": "Escape Room: Tournament of Champions",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWNlMjU3NGQtYTEwZC00NDE3LWFmMTgtZTEzNjA1OGZiZjI3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "watched": true,
+    "added": "2026-12-15"
+  },
+  {
+    "id": "tt5886046",
+    "title": "Escape Room",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjQ2NDMwMTY3MF5BMl5BanBnXkFtZTgwNDg5OTc1NjM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "watched": true,
+    "added": "2026-12-15"
+  },
+  {
+    "id": "tt0434409",
+    "title": "V for Vendetta",
+    "year": "2006",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDEwOTRjNjgtOGY0MC00NGYxLWFmYmQtNjc1ZjVhMTc0OWUxXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-12-14"
+  },
+  {
+    "id": "tt1247640",
+    "title": "District 13: Ultimatum",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTBiMTUyNmMtYWU1NS00MDdmLThhZmUtNGM1MWJiMGM4NDYwXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-12-13"
+  },
+  {
+    "id": "tt1935859",
+    "title": "Miss Peregrine's Home for Peculiar Children",
+    "year": "2016",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTU0Nzc5NzI5NV5BMl5BanBnXkFtZTgwNTk1MDE4MDI@._V1_QL75_UY562_CR34,0,380,562_.jpg",
     "genres": [
       "Adventure",
+      "Drama",
+      "Family"
+    ],
+    "watched": false,
+    "added": "2026-12-13"
+  },
+  {
+    "id": "tt11657662",
+    "title": "The Witcher: Nightmare of the Wolf",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODQzNDE4N2ItZDAwMC00YzA3LTkwMTEtZDgyMjE3M2ZiY2NiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-12-13"
+  },
+  {
+    "id": "tt5180504",
+    "title": "The Witcher",
+    "year": "2019–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTQzMzNmMzUtODgwNS00YTdhLTg5N2MtOWU1YTc4YWY3NjRlXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": true,
+    "added": "2026-12-13"
+  },
+  {
+    "id": "tt1916640",
+    "title": "Alex Rider: Stormbreaker",
+    "year": "2006",
+    "type": "game",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjAwODY1NzAzNF5BMl5BanBnXkFtZTYwODUxNDc3._V1_.jpg",
+    "genres": [],
+    "watched": false,
+    "added": "2026-12-13"
+  },
+  {
+    "id": "tt6964748",
+    "title": "Alex Rider",
+    "year": "2020–2024",
+    "type": "series",
+    "poster": "https://resizing.flixster.com/Z-cmEHMiqTA9budlt6v_Ycw28f0=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vZDJlMzNkMDYtNDljYy00NzczLTg4OWItOTAyYjcwN2QwNmRhLnBuZw==",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-13"
+  },
+  {
+    "id": "tt0358349",
+    "title": "Agent Cody Banks 2: Destination London",
+    "year": "2004",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE4NDg4MDgxNF5BMl5BanBnXkFtZTcwMTc3NTQyMQ@@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": false,
+    "added": "2026-12-13"
+  },
+  {
+    "id": "tt0313911",
+    "title": "Agent Cody Banks",
+    "year": "2003",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzMwMjc5NzUyNF5BMl5BanBnXkFtZTcwNjA5MDcyNA@@._V1_QL75_UX380_CR0,21,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": false,
+    "added": "2026-12-13"
+  },
+  {
+    "id": "tt33204697",
+    "title": "Secret Level",
+    "year": "2024–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWEwMjgwOTYtZmM1MC00MzdhLWJhMmUtNmNhNGMxMDdkYzNmXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Short",
+      "Action"
+    ],
+    "watched": false,
+    "added": "2026-12-12"
+  },
+  {
+    "id": "tt1001526",
+    "title": "Megamind",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTAzMzI0NTMzNDBeQTJeQWpwZ15BbWU3MDM3NTAyOTM@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-12-11"
+  },
+  {
+    "id": "tt2337576",
+    "title": "Scooby-Doo! WrestleMania Mystery",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjE3NzE1MDQ2Nl5BMl5BanBnXkFtZTgwNDMyNzE4MDE@._V1_SX300.jpg",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Family",
+      "Mystery",
+      "Sport"
+    ],
+    "watched": true,
+    "added": "2026-12-11"
+  },
+  {
+    "id": "tt0106140",
+    "title": "Sonic the Hedgehog",
+    "year": "1993–1994",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzRiMGYyYTItMmRlMC00ZmE2LTk4OTEtOTJiOWM2OTBkNGYyXkEyXkFqcGc@._V1_SX300.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-12-11"
+  },
+  {
+    "id": "tt18259086",
+    "title": "Sonic the Hedgehog 3",
+    "year": "2024",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjZjNjE5NDEtOWJjYS00Mjk2LWI1ZDYtOWI1ZWI3MzRjM2UzXkEyXkFqcGc@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-12-11"
+  },
+  {
+    "id": "tt12412888",
+    "title": "Sonic the Hedgehog 2",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDBiYzk0YTMtNWRiYi00YWY0LWE3NjgtYmJiYTAwZmYzOTM0XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-12-11"
+  },
+  {
+    "id": "tt3794354",
+    "title": "Sonic the Hedgehog",
+    "year": "2020",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTg2Yjc5MzItNzVmMi00MTllLWI2MDQtOTYyOWNjYWIxNzEzXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-12-11"
+  },
+  {
+    "id": "tt26743210",
+    "title": "How to Train Your Dragon",
+    "year": "2025",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODA5Y2M0NjctNWQzMy00ODRhLWE0MzUtYmE1YTAzZjYyYmQyXkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-12-11"
+  },
+  {
+    "id": "tt3563156",
+    "title": "Anjaan",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmUyY2VjOTItYTZlNi00MDcxLTg4MWMtMmQ0ZWQ1OTU4NWQwXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt4180514",
+    "title": "Tremors 5: Bloodlines",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjczMDQxMDUxOV5BMl5BanBnXkFtZTgwOTAxMjE1NjE@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt0334541",
+    "title": "Tremors 4: The Legend Begins",
+    "year": "2004",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGExYzc5YzYtMTRjNy00ZTJiLWJiNDktZDk0MzllMmVhZWIyXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Horror",
+      "Sci-Fi",
+      "Thriller",
+      "Western"
+    ],
+    "watched": true,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt0259685",
+    "title": "Tremors 3: Back to Perfection",
+    "year": "2001",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjg2MjNlMWEtZjMwZS00ZDc4LTkxNGQtOGRlMGI2ZDA5ZDRkXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt0114720",
+    "title": "Tremors II: Aftershocks",
+    "year": "1996",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWI0MjY1NjgtYzI0MS00Yzg4LWIyNzgtZmY4YmJmOTNjYTg4XkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt0100814",
+    "title": "Tremors",
+    "year": "1990",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTEzNjkwMzIyMjZeQTJeQWpwZ15BbWU4MDI2NTU5ODYx._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "watched": true,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt24053860",
+    "title": "The Day of the Jackal",
+    "year": "2024–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmI3NDY1MGYtNTJmNy00NjA3LTk1OWUtM2IyN2M3MjFiMTZkXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt1479534",
+    "title": "Skyrunners",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmE2MjQ2ZDMtOTZlZS00ZTI5LWJmZGMtMjc2ZDNkODRiNjFmXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "genres": [
+      "Family",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt1724970",
+    "title": "Beyond Skyline",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTgwNzA0ZjEtNzkzMi00ZTFlLWI5NDgtMTM1MzM3ZTc4MTIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "watched": true,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt1564585",
+    "title": "Skyline",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjAwNDkwOTc5M15BMl5BanBnXkFtZTcwMTE2MTMwNA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-12-10"
+  },
+  {
+    "id": "tt1440129",
+    "title": "Battleship",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjI5NTM5MDA2N15BMl5BanBnXkFtZTcwNjkwMzQxNw@@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-09"
+  },
+  {
+    "id": "tt37535100",
+    "title": "Bethlehem Kudumba Unit",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTU5OWQ4YTgtZTZiMi00ZjE2LTk1MjgtYjcyNDZiODBjYTQ3XkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "watched": false,
+    "added": "2026-12-09"
+  },
+  {
+    "id": "tt3850590",
+    "title": "Krampus",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjk0MjMzMTI3NV5BMl5BanBnXkFtZTgwODEyODkxNzE@._V1_QL75_UX380_CR0,23,380,562_.jpg",
+    "genres": [
+      "Comedy",
+      "Fantasy",
+      "Horror"
+    ],
+    "watched": false,
+    "added": "2026-12-06"
+  },
+  {
+    "id": "tt1653690",
+    "title": "Ong Bak 3",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc3MjkyMzk4N15BMl5BanBnXkFtZTcwODQxMDg5Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action"
+    ],
+    "watched": false,
+    "added": "2026-12-05"
+  },
+  {
+    "id": "tt0785035",
+    "title": "Ong Bak 2",
+    "year": "2008",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODUzMjVkMDItNmQ3OS00ZjNlLWE1ZjMtNGI5YTY1NmI1M2MyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action"
+    ],
+    "watched": false,
+    "added": "2026-12-05"
+  },
+  {
+    "id": "tt0368909",
+    "title": "Ong-Bak: The Thai Warrior",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTcwMTAzNDItODg2MC00MjE0LWEyNzYtYzZjNjZmNjdhODE2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-12-05"
+  },
+  {
+    "id": "tt1636691",
+    "title": "Generator Rex",
+    "year": "2010–2013",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTAwNDFjYTEtMjc0Yi00OTg5LThmMDEtOThkZjVlNTVjNzc0XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt2322441",
+    "title": "Fifty Shades of Grey",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE1MTM4NDAzOF5BMl5BanBnXkFtZTgwNTMwNjI0MzE@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Drama",
+      "Romance",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt1673434",
+    "title": "The Twilight Saga: Breaking Dawn - Part 2",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcyMzUyMzY1OF5BMl5BanBnXkFtZTcwNDQ4ODk1OA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt1324999",
+    "title": "The Twilight Saga: Breaking Dawn - Part 1",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjBlY2M2MTctMzU3Yi00MTY3LTlkMTAtMzhlMzY1YjZlYTA2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt1325004",
+    "title": "The Twilight Saga: Eclipse",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDMwNjAzNzYwOF5BMl5BanBnXkFtZTcwMDY5NzcyMw@@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt1259571",
+    "title": "The Twilight Saga: New Moon",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTI3MjE3NDIxNF5BMl5BanBnXkFtZTcwODM3NTY5Mg@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt1099212",
+    "title": "Twilight",
+    "year": "2008",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ2NzUxMTAxN15BMl5BanBnXkFtZTcwMzEyMTIwMg@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Romance"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt6450804",
+    "title": "Terminator: Dark Fate",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTU2OGFhYjktNDJhMC00NmU5LWE1OWItNzg5ODU1MzdmNTZkXkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt1340138",
+    "title": "Terminator Genisys",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjM1NTc0NzE4OF5BMl5BanBnXkFtZTgwNDkyNjQ1NTE@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt0438488",
+    "title": "Terminator Salvation",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWY1OWQ4ZWQtYzZkOS00ZTU0LWE3MDItOTg3YzdmODRkMDVjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt0181852",
+    "title": "Terminator 3: Rise of the Machines",
+    "year": "2003",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk5NzM1ODgyN15BMl5BanBnXkFtZTcwMzA5MjAzMw@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt0103064",
+    "title": "Terminator 2: Judgment Day",
+    "year": "1991",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGMyMGNkMDUtMjc2Ni00NWFlLTgyODEtZTY2MzBiZTg0OWZiXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt0088247",
+    "title": "The Terminator",
+    "year": "1984",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmE0YzIxM2QtMGNlMi00MjRmLWE3MWMtOWQzMGVjMmU0YTFmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt28674121",
+    "title": "Salaar 2",
+    "year": "2025",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWNjMWQ0MDQtMGFmNC00NTQ0LTkwYWItNDcxOTY0MTQyNzU5XkEyXkFqcGdeQXVyMTcxODI1Mzc1._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt13927994",
+    "title": "Salaar",
+    "year": "2023",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzU2MzZiOTEtZTgwOS00MTdlLWJmMDQtNjdjOGIxYTA0NTYxXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt10698680",
+    "title": "K.G.F: Chapter 2",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmQzZjVkZTUtYjI4ZC00ZDJmLWI0ZDUtZTFmMGM1Mzc5ZjIyXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt7838252",
+    "title": "K.G.F: Chapter 1",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2M0YmIxNzItOWI4My00MmQzLWE0NGYtZTM3NjllNjIwZjc5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt2461132",
+    "title": "Happy New Year",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjc3MjY0NzctMGYwNy00ZGYyLThiOTctMjI1MWRkNmU3ZWNiXkEyXkFqcGc@._V1_QL75_UY562_CR25,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt2112124",
+    "title": "Chennai Express",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE2OTEyOTA3OV5BMl5BanBnXkFtZTcwNjI4MDk3OQ@@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Romance"
+    ],
+    "watched": true,
+    "added": "2026-12-04"
+  },
+  {
+    "id": "tt1190634",
+    "title": "The Boys",
+    "year": "2019–2026",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjU4OWNiYzQtMzc1NS00NjZlLTgyYTctZWY4ZmEzMTkxYjA4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime"
+    ],
+    "watched": true,
+    "added": "2026-12-01"
+  },
+  {
+    "id": "tt28069611",
+    "title": "Star Wars: Starfighter",
+    "year": "2027",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWFkM2JmMDktNWEyNS00NGRkLTk3NDMtMzA5YjQyMTM0NWI5XkEyXkFqcGc@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-12-01"
+  },
+  {
+    "id": "tt4649466",
+    "title": "Kingsman: The Golden Circle",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjQ3OTgzMzY4NF5BMl5BanBnXkFtZTgwOTc4OTQyMzI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-28"
+  },
+  {
+    "id": "tt2802144",
+    "title": "Kingsman: The Secret Service",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODk1MTYwNTAtYmI5Zi00OWYyLWE0MzQtOWE4NDIxZmU2MjMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-28"
+  },
+  {
+    "id": "tt4052886",
+    "title": "Lucifer",
+    "year": "2016–2021",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzMwNzI3MWItZTIzYi00YjkxLThhOWQtYmUwYjg4NWM0ZWI1XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-23"
+  },
+  {
+    "id": "tt0407304",
+    "title": "War of the Worlds",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDUyODAzNDI1Nl5BMl5BanBnXkFtZTcwMDA2NDAzMw@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-23"
+  },
+  {
+    "id": "tt0162661",
+    "title": "Sleepy Hollow",
+    "year": "1999",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWIwMTIxZTQtNDZhNS00ZDZlLTg5MTEtOTNkMmNjOGUzMTA1XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Fantasy",
+      "Horror",
+      "Mystery"
+    ],
+    "watched": true,
+    "added": "2026-11-21"
+  },
+  {
+    "id": "tt2243973",
+    "title": "Hannibal",
+    "year": "2013–2015",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjBmYjdiMzItNTEwNi00YTI2LTg4YjctOTRjNDYxNTUxNGQ1XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror"
+    ],
+    "watched": false,
+    "added": "2026-11-18"
+  },
+  {
+    "id": "tt31349844",
+    "title": "Runner",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOThmN2YyMzMtN2Y2Zi00MjViLTg2NzQtNGM0ZDU3ZDAyYThhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-14"
+  },
+  {
+    "id": "tt0286112",
+    "title": "Shaolin Soccer",
+    "year": "2001",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2JhYTkzYmUtYjY1Mi00OWNjLTk4N2ItNDRkZTIyMzgyMjMyXkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-12"
+  },
+  {
+    "id": "tt27995114",
+    "title": "Dept. Q",
+    "year": "2025–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWQ3MDQ2MGQtOGM0MC00MzlkLWE0ODQtYzE4Zjc3Mjc1ZWI5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "watched": false,
+    "added": "2026-11-12"
+  },
+  {
+    "id": "tt28118211",
+    "title": "A Good Girl's Guide to Murder",
+    "year": "2024–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTEzODM2NzYtMzU5NC00OWFlLWFkZTktNzEzODVjOTI3YWJkXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "watched": false,
+    "added": "2026-11-12"
+  },
+  {
+    "id": "tt9698442",
+    "title": "Behind Her Eyes",
+    "year": "2021",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTYzZjMzMTctNWZjYy00MGYxLWEzZTAtOTc5ZTcxNDAzNGUxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-12"
+  },
+  {
+    "id": "tt1234721",
+    "title": "RoboCop",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjAyOTUzMTcxN15BMl5BanBnXkFtZTgwMjkyOTc1MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-12"
+  },
+  {
+    "id": "tt31227572",
+    "title": "Predator: Badlands",
+    "year": "2025",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTdjZGUxMTItNjRkNS00N2VhLWE4MjMtMjVhODMwMGIxNjUwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt1424381",
+    "title": "Predators",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODNhMWY0MDQtNjgwZC00YjM3LWEwMDItMWM3MTg4ZjA5ODgwXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt0758730",
+    "title": "Aliens vs. Predator: Requiem",
+    "year": "2007",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTI5NDY2NDUwM15BMl5BanBnXkFtZTYwNzQxMTA3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt3829266",
+    "title": "The Predator",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjM5MDk2NDIxMF5BMl5BanBnXkFtZTgwNjU5NDk3NTM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt0100403",
+    "title": "Predator 2",
+    "year": "1990",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjFjMjRkYWUtNmI4YS00ZmMwLWFiMmYtNWViY2RjZjMyODQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt0370263",
+    "title": "Alien vs. Predator",
+    "year": "2004",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTU4MjIwMTcyMl5BMl5BanBnXkFtZTYwMTYwNDA3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "watched": false,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt0093773",
+    "title": "Predator",
+    "year": "1987",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWEzMDI0MTUtMjQ0Yy00MGRhLWI4YjAtZTgzZTM3NTYxZGJkXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Horror"
+    ],
+    "watched": false,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt2034800",
+    "title": "The Great Wall",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjA3MjAzOTQxNF5BMl5BanBnXkFtZTgwOTc5OTY1OTE@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt1216475",
+    "title": "Cars 2",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTUzNTc3MTU3M15BMl5BanBnXkFtZTcwMzIxNTc3NA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt0317219",
+    "title": "Cars",
+    "year": "2006",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTg5NzY0MzA2MV5BMl5BanBnXkFtZTYwNDc3NTc2._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt0359013",
+    "title": "Blade: Trinity",
+    "year": "2004",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE0Nzg2MzI3MF5BMl5BanBnXkFtZTYwMjExODQ3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt0187738",
+    "title": "Blade II",
+    "year": "2002",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzJiMTFmOTQtNjUyNS00YTY0LWIxOWYtZGQ1NTNiYTBmZGI3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt0120611",
+    "title": "Blade",
+    "year": "1998",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzAzMmY3OWMtNDgyMS00Y2U4LTlmM2UtY2YwMmM0MDI5ODJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-10"
+  },
+  {
+    "id": "tt1477834",
+    "title": "Aquaman",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTk5ODg0OTU5M15BMl5BanBnXkFtZTgwMDQ3MDY3NjM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1790809",
+    "title": "Pirates of the Caribbean: Dead Men Tell No Tales",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTYyMTcxNzc5M15BMl5BanBnXkFtZTgwOTg2ODE2MTI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1298650",
+    "title": "Pirates of the Caribbean: On Stranger Tides",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE5MjkwODI3Nl5BMl5BanBnXkFtZTcwNjcwMDk4NA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt0449088",
+    "title": "Pirates of the Caribbean: At World's End",
+    "year": "2007",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjIyNjkxNzEyMl5BMl5BanBnXkFtZTYwMjc3MDE3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt0383574",
+    "title": "Pirates of the Caribbean: Dead Man's Chest",
+    "year": "2006",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcwODc1MTMxM15BMl5BanBnXkFtZTYwMDg1NzY3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt0325980",
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": "2003",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDhlMzEyNzItMTA5Mi00YWRhLThlNTktYTQyMTA0MDIyNDEyXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1571234",
+    "title": "Mortal Engines",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzY1MDA2OTQ0N15BMl5BanBnXkFtZTgwMTkzNjU2NTM@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1104001",
+    "title": "Tron: Legacy",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk4NTk4MTk1OF5BMl5BanBnXkFtZTcwNTE2MDIwNA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1745960",
+    "title": "Top Gun: Maverick",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDBkZDNjMWEtOTdmMi00NmExLTg5MmMtNTFlYTJlNWY5YTdmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt9561862",
+    "title": "Love, Death & Robots",
+    "year": "2019–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDY3OTZiYzktN2U5My00MzRhLWJiZjItZjNlZmM3OGViZmFiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Short",
+      "Action"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt6095472",
+    "title": "The Angry Birds Movie 2",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzZmMDVhYzYtZDdmZS00MTg1LTliMjMtNDVmZDhkMTM1MTYwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1985949",
+    "title": "The Angry Birds Movie",
+    "year": "2016",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTY3MjU0NDA0OF5BMl5BanBnXkFtZTgwNTc0MTU3OTE@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt3717490",
+    "title": "Power Rangers",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDA3MTk3NzE0MF5BMl5BanBnXkFtZTgwOTYxNTQyOTE@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt26674627",
+    "title": "Resident Evil: Death Island",
+    "year": "2023",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzg0OWYwOTMtYjVhNy00NzY0LWJiYTMtMGQ3OTczMmEwZmVhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Horror"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt0411477",
+    "title": "Hellboy II: The Golden Army",
+    "year": "2008",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjA5NzgyMjc2Nl5BMl5BanBnXkFtZTcwOTU3MDI3MQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt0167190",
+    "title": "Hellboy",
+    "year": "2004",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWZhODhmZjktNmIzNC00NGRmLTkyMDEtODVmMzVmNGQwYWU0XkEyXkFqcGc@._V1_QL75_UY562_CR15,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt0360486",
+    "title": "Constantine",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjNhNTlmYmYtYjcxZi00ZDU1LTkxMWYtYzFlMWMzY2RiODM1XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Horror"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt9177882",
+    "title": "Constantine: City of Demons",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGQxOTg2YWYtM2VhMy00NGY1LWI0ODQtZWUxMjJmZGE4NmZhXkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1515091",
+    "title": "Sherlock Holmes: A Game of Shadows",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQwMzQ5Njk1MF5BMl5BanBnXkFtZTcwNjIxNzIxNw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Mystery"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt0988045",
+    "title": "Sherlock Holmes",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTg0NjEwNjUxM15BMl5BanBnXkFtZTcwMzk0MjQ5Mg@@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Mystery"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1475582",
+    "title": "Sherlock",
+    "year": "2010–2017",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjRhZDdjMDYtMTg5Yy00NGI4LWI3ZDgtYjNkNDc4MzJkNDRjXkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt0418279",
+    "title": "Transformers",
+    "year": "2007",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjM3ZDA2YmItMzhiMi00ZGI3LTg3ZGQtOTk3Nzk0MDY0ZDZhXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1399103",
+    "title": "Transformers: Dark of the Moon",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkwOTY0MTc1NV5BMl5BanBnXkFtZTcwMDQwNjA2NQ@@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1055369",
+    "title": "Transformers: Revenge of the Fallen",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjk4OTczOTk0NF5BMl5BanBnXkFtZTcwNjQ0NzMzMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-09"
+  },
+  {
+    "id": "tt1206885",
+    "title": "Rambo: Last Blood",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWM5NzVlNzMtMDNhNy00OGMxLTlmYTktOGIwMzRlZmE0ZWVmXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-08"
+  },
+  {
+    "id": "tt10234724",
+    "title": "Moon Knight",
+    "year": "2022",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDAzNmYwZjgtNDc3YS00ZDMyLTk0MjktMTg4MGNmNGU3MjlhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt6344664",
+    "title": "Code Geass: Lelouch of the Re;Surrection",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzI0NTliYTAtNDQyNS00YmY2LWIxZGQtY2FmMWJmNGFjYjcwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt0994314",
+    "title": "Code Geass: Lelouch of the Rebellion",
+    "year": "2006–2008",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTk4MWYwNmUtODFjNC00NWJhLWExNGYtMGU4YmRlNzEwOTY1XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Drama"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt9419884",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2YxZGRjMzYtZjE1ZC00MDI0LThjZmQtZTZmMzVmMmQ2NzBmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt1211837",
+    "title": "Doctor Strange",
+    "year": "2016",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjgwNzAzNjk1Nl5BMl5BanBnXkFtZTgwMzQ2NjI1OTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt1659175",
+    "title": "Transformers Prime",
+    "year": "2010–2013",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjRiODgwNmYtZjk3Ny00YTFiLTgxM2MtNmVjMWEwZTNjYjkyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt8864596",
+    "title": "Transformers One",
+    "year": "2024",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWI1ZDY1YTQtMjRkNy00ZDZhLWE3OTItMTIwNzliY2Y1MTZhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt5090568",
+    "title": "Transformers: Rise of the Beasts",
+    "year": "2023",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTVkZWY5MmItYjY3OS00OWY3LTg2NWEtOWE1NmQ4NGMwZGNlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt3371366",
+    "title": "Transformers: The Last Knight",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWNlNjU3ZTItYTY3Mi00YTU1LTk4NjQtYjQ3MjFiNjcyODliXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt2109248",
+    "title": "Transformers: Age of Extinction",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjEwNTg1MTA5Nl5BMl5BanBnXkFtZTgwOTg2OTM4MTE@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt3291150",
+    "title": "The Expendables 4",
+    "year": "2023",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjgyMmRmM2EtYWY5ZC00ZTllLWJhM2QtMGRlNGEzMWEzYzllXkEyXkFqcGc@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt2333784",
+    "title": "The Expendables 3",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODU5ODMyMzg2MV5BMl5BanBnXkFtZTgwMTA2MTcxMjE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt1764651",
+    "title": "The Expendables 2",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDMyOWU1N2EtNWU5ZC00MTdmLTgxNDItYjFhMmFlMmQyNzc4XkEyXkFqcGc@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt1320253",
+    "title": "The Expendables",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTUwODQyNjM0NF5BMl5BanBnXkFtZTcwNDMwMTU1Mw@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tt2293002",
+    "title": "Ben 10: Omniverse",
+    "year": "2012–2014",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjE1N2EzYzQtMWExOC00N2FjLWEwYjMtNjdlNWUwYzQwMzEyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1622696",
+    "title": "Ben 10: Ultimate Alien",
+    "year": "2010–2012",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWIxMjZmNTQtNzkxZi00NTU5LThhOGYtODEyZGYyNDdkNTQxXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1192169",
+    "title": "Ben 10: Alien Force",
+    "year": "2008–2010",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGQ5YWFjYjItODE5OC00ZDQxLTk5ZmYtNzY0YzM4NjIyMWFlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0760437",
+    "title": "Ben 10",
+    "year": "2005–2008",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWVjODZjNDgtYjk4ZS00OTg5LTg5NDQtZDMxZDQ4ZmM5MGJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt6264654",
+    "title": "Free Guy",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2I0MGMxYjUtZTZiMS00MzMxLTkzNWYtMDUyZmUwY2ViYTljXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0121164",
+    "title": "Corpse Bride",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk1MTY1NjU4MF5BMl5BanBnXkFtZTcwNjIzMTEzMw@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Drama"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1228705",
+    "title": "Iron Man 2",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWYyOGQzOGYtMGQ1My00ZWYxLTgzZjktZWYzN2IwYjkxYzM0XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1300854",
+    "title": "Iron Man 3",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjIzMzAzMjQyM15BMl5BanBnXkFtZTcwNzM2NjcyOQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0371746",
+    "title": "Iron Man",
+    "year": "2008",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTczNTI2ODUwOF5BMl5BanBnXkFtZTcwMTU0NTIzMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2395427",
+    "title": "Avengers: Age of Ultron",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODBhYTg1NGQtNGVmNS00ZTdiLThjYTYtZDFkNzRiNTZmNDZjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt4154756",
+    "title": "Avengers: Infinity War",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt4154796",
+    "title": "Avengers: Endgame",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0848228",
+    "title": "The Avengers",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzUtNzJjOS00NGNlLTgxMzctZTY4YTE1Y2Y1ZTU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0259324",
+    "title": "Ghost Rider",
+    "year": "2007",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzIyNDE5ODI1OV5BMl5BanBnXkFtZTcwNTIyNDE0MQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt31036941",
+    "title": "Jurassic World: Rebirth",
+    "year": "2025",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjg2NTcwYWQtYzk4NS00MTJhLWEzZjItMzIxNjk3YzlkYzU0XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt8041270",
+    "title": "Jurassic World: Dominion",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGExMWU2NWMtNzczYi00NjQ4LTk2YzctZGZkYmRmMDdhMjllXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0163025",
+    "title": "Jurassic Park III",
+    "year": "2001",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2FmMjhlZDYtNmYyMy00NTdjLTlhYzYtZWNlMDY2MmUzOGM2XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt4881806",
+    "title": "Jurassic World: Fallen Kingdom",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzIxMjYwNDEwN15BMl5BanBnXkFtZTgwMzk5MDI3NTM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0119567",
+    "title": "The Lost World: Jurassic Park",
+    "year": "1997",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGI3NDg5N2ItZGIyZi00ZWNkLWFlODUtZDA1Y2Q1M2U4NGM2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0369610",
+    "title": "Jurassic World",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzBhNzlkM2UtZTQyOC00NjUyLTkzMmMtNDQ1YTM5N2NmMGE5XkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0107290",
+    "title": "Jurassic Park",
+    "year": "1993",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0372873",
+    "title": "Dragon Wars: D-War",
+    "year": "2007",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc2OTk1MzUzMl5BMl5BanBnXkFtZTcwNjE0ODI1MQ@@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt6404896",
+    "title": "Constantine: City of Demons",
+    "year": "2018–2019",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDk5MzBhZTAtMjE3ZS00YTlhLWFmZDQtMTEzM2NjOTYxNzBjXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Short",
+      "Action"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt3489184",
+    "title": "Constantine",
+    "year": "2014–2015",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTUwNTYzOWEtNWE1OS00OWRlLTk1MjYtNjI5ZDc2OGVlMzIxXkEyXkFqcGc@._V1_QL75_UX380_CR0,13,380,562_.jpg",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt4600952",
+    "title": "The Guardians",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzczODZjYTctY2Q5MC00Mjg0LWIzZmYtM2ExZmJmMzM0ODRlXkEyXkFqcGc@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1446192",
+    "title": "Rise of the Guardians",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkzMjgwMDg1M15BMl5BanBnXkFtZTcwMTgzNTI1OA@@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt3896198",
+    "title": "Guardians of the Galaxy: Vol. 2",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWE5MGI3MDctMmU5Ni00YzI2LWEzMTQtZGIyZDA5MzQzNDBhXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2015381",
+    "title": "Guardians of the Galaxy",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2ZmNjQ2MzAtNDlhNi00MmQyLWJhZDMtNmJiMjFlOWY4MzcxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt14948432",
+    "title": "Red One",
+    "year": "2024",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmFkMjE4NjQtZTVmZS00MDZjLWE2ZmEtZTkzODljNjhlNWUxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt7991608",
+    "title": "Red Notice",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGNjNGQ3MmItYTM5NS00NjBiLWI0ZTItZDE5ZjQyNjg3ODBjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt11126994",
+    "title": "Arcane",
+    "year": "2021–2024",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjA2NzhlMDItNWRmZC00MzRjLWE3ZjAtZjBlZDAwOWY2ODdjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt6660498",
+    "title": "Devilman: Crybaby",
+    "year": "2018",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjRjOGI4M2YtMGQ4NC00OTk3LTg4MWItYjBjYzNiOGI0Y2ZkXkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Drama"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1332653",
+    "title": "The Day of the Triffids",
+    "year": "2009",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTg1MTUwNjUyMV5BMl5BanBnXkFtZTcwNDQ4MzgxMw@@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1062161",
+    "title": "The Hive",
+    "year": "2008",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmVjNjk2ZTYtMDUyOC00ZDY4LWFjNDgtYTMyYzJmOGViYjI4XkEyXkFqcGc@._V1_SX300.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2283336",
+    "title": "Men in Black: International",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTI0ZjJlODYtNTAyOS00ZDk4LTk0M2ItNDljMzY5NmZkYTRkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1409024",
+    "title": "Men in Black 3",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTU2NTYxODcwMF5BMl5BanBnXkFtZTcwNDk1NDY0Nw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0120912",
+    "title": "Men in Black II",
+    "year": "2002",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNDA0NTMxMV5BMl5BanBnXkFtZTYwMDE2NzY2._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0119654",
+    "title": "Men in Black",
+    "year": "1997",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmQ0YTdhYzEtMjIxZC00MGFiLTlmNjktZmFlOWE2M2QxOTRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0373074",
+    "title": "Kung Fu Hustle",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGU2OWVlM2ItZGZlOC00Yzk2LWE1NzEtMDYwMzE4YTE5MzQ2XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt18305072",
+    "title": "Constantine: The House of Mystery",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGUxYmEwZjItMThkMS00YmQ1LWFlNjQtZTUyYWEwYzVhNWE1XkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Fantasy",
+      "Horror"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt21094994",
+    "title": "R.I.P.D. 2: Rise of the Damned",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODA4Y2UxZjItOGY5NS00ZGJjLWIxMWMtZjczODQ1NzQwY2NiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0790736",
+    "title": "R.I.P.D.",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTM5OTYxNzE5N15BMl5BanBnXkFtZTcwMDU1MTQ4OQ@@._V1_QL75_UX380_CR0,21,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt13443470",
+    "title": "Wednesday",
+    "year": "2022–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2E1NDI5OWEtODJmYi00Nzg2LWI4MjUtODFiMTU2YWViOTU3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0358082",
+    "title": "Robots",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDYyNjY1NjY1M15BMl5BanBnXkFtZTcwNjk5MDczMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt3042408",
+    "title": "Who Am I",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDFmNDY0NWUtMzZhYS00ZDk4LTg0MWItMTg5MDliZWExNmI4XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt6741278",
+    "title": "Invincible",
+    "year": "2021–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGM5MmM2ZDAtMzBjNS00NjMxLWE4ZTMtNzFjMWMxYzU2ZThjXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt9813792",
+    "title": "From",
+    "year": "2022–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDAwNDljNWEtNWE1Zi00YjFlLWEzM2UtY2E3ZTM1MTcxMTcyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0844653",
+    "title": "Legend of the Seeker",
+    "year": "2008–2010",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODcyNTM4MjUwOF5BMl5BanBnXkFtZTcwNTE5Mjc2Nw@@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1199099",
+    "title": "Merlin",
+    "year": "2008–2012",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmI5NDgyZmQtNDc3YS00Mjg0LThmMzEtZjcyNzczOTJlYWY4XkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0944947",
+    "title": "Game of Thrones",
+    "year": "2011–2019",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt3731562",
+    "title": "Kong: Skull Island",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcwMjcxYTQtYjJlOS00YTE1LWIyZGYtOGRlOTBlMWZmYTliXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt14539740",
+    "title": "Godzilla X Kong: The New Empire",
+    "year": "2024",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTY0N2MzODctY2ExYy00OWYxLTkyNDItMTVhZGIxZjliZjU5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0120685",
+    "title": "Godzilla",
+    "year": "1998",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzdmYmUzYjAtMmJhNi00NGU3LWJiODYtM2I5MGFhZjBhM2NhXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt23289160",
+    "title": "Godzilla Minus One",
+    "year": "2023",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjc5MjllMGUtMDIwMS00ZDVkLWEzODQtM2NlMTMwMTZhNThmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt3741700",
+    "title": "Godzilla: King of the Monsters",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDVhMjk2OGUtYzYxNS00NzBjLTk5YTItYzI0ZjgzNjY1NmI0XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt5034838",
+    "title": "Godzilla vs. Kong",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjZlYjUwZjItZmQ1ZS00NDU2LWFhNWMtMGRmMmZiMzliY2NhXkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0831387",
+    "title": "Godzilla",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODE2NTdmMmYtY2U1OS00MjExLWIwNjQtYjQ5NTA0ZDZmZjZiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt4777008",
+    "title": "Maleficent: Mistress of Evil",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTY4YjYwYzMtYTg1NC00ZmJiLTk0OTYtMWMzM2Y4Yzc5MDc2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Family"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1587310",
+    "title": "Maleficent",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjAwMzAzMzExOF5BMl5BanBnXkFtZTgwOTcwMDA5MTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Family"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0870154",
+    "title": "Jungle Cruise",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWU5ZTBkMjQtMzg2Yi00ZmJlLTk4YWEtYTc0ZjU1YzE1NGNkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt7975244",
+    "title": "Jumanji: The Next Level",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWFjODExZWEtYzIwYS00M2YwLTk4YTktNDQ5ZmVmOThiNmI1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0113497",
+    "title": "Jumanji",
+    "year": "1995",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTFkMjFmODgtYzRiZi00NmQwLTliZWMtMzRhMWQ5ZmY3ZDExXkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2283362",
+    "title": "Jumanji: Welcome to the Jungle",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjI5MzdmODctYjA4NS00ZmMxLWJlOWUtOGVhMjA0OGMxMWYzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0338459",
+    "title": "Spy Kids 3: Game Over",
+    "year": "2003",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE1MzVhNjgtMDE5Zi00YmIyLWI4ZTQtZTBiZTRkNmFhZjUzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0287717",
+    "title": "Spy Kids 2: Island of Lost Dreams",
+    "year": "2002",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2FhMTgzNWItYjlkMC00NGFmLTllNTQtMTFlYWE0ODBhYjg5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0227538",
+    "title": "Spy Kids",
+    "year": "2001",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTQyNDA0ZDctZjFkMC00NDA1LWI3Y2QtOWY5OWE0NTQ2YzJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0437086",
+    "title": "Alita: Battle Angel",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGNlMGQ3ODEtMjMyMC00ODZjLWJmYzItMmM0ZjJjMTc3NzMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1630029",
+    "title": "Avatar: The Way of Water",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWI0Y2NkOWEtMmM2OC00MjQ3LWI1YzItZGQxYzQ3NzI4NWZmXkEyXkFqcGc@._V1_QL75_UY562_CR6,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0499549",
+    "title": "Avatar",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDEzMmQwZjctZWU2My00MWNlLWE0NjItMDJlYTRlNGJiZjcyXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2386490",
+    "title": "How to Train Your Dragon: The Hidden World",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjIwMDIwNjAyOF5BMl5BanBnXkFtZTgwNDE1MDc2NTM@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1646971",
+    "title": "How to Train Your Dragon 2",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzMwMTAwODczN15BMl5BanBnXkFtZTgwMDk2NDA4MTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0892769",
+    "title": "How to Train Your Dragon",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjA5NDQyMjc2NF5BMl5BanBnXkFtZTcwMjg5ODcyMw@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0398286",
+    "title": "Tangled",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTAxNDYxMjg0MjNeQTJeQWpwZ15BbWU3MDcyNTk2OTM@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt4520988",
+    "title": "Frozen II",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTE1YjlmZjctNjIwNi00NDQ0LTlmMzgtYWZkY2RkZTMwNTdmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2294629",
+    "title": "Frozen",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ1MjQwMTE5OF5BMl5BanBnXkFtZTgwNjk3MTcyMDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0165982",
+    "title": "Sinbad: Legend of the Seven Seas",
+    "year": "2003",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTIyMzE1ODI3NF5BMl5BanBnXkFtZTYwMDE3NDc2._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt3915174",
+    "title": "Puss in Boots: The Last Wish",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzg0MWUzMjctYjVlOS00NzVjLWIwZDMtNzg1YzNkYzdjNTMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0848537",
+    "title": "Epic",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTJmMWJmZTktZmM2Zi00ZmE0LWJiYWMtMDRlNDdhMmVjNjA3XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1192628",
+    "title": "Rango",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc4NjEyODE1OV5BMl5BanBnXkFtZTcwMjYzNTkxNA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt1302011",
+    "title": "Kung Fu Panda 2",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmIxMGYzMTUtZDQzYy00ODc4LWE1YzQtZGMwYTc0YTYyYTE0XkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0441773",
+    "title": "Kung Fu Panda",
+    "year": "2008",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDU5MDNiMGItYjVmZi00NDUxLTg2OTktNGE0NzNlNzM4NzgyXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2184339",
+    "title": "The Purge",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQzNTcwODEyM15BMl5BanBnXkFtZTcwMjM1MDI0OQ@@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt22084616",
+    "title": "Spider-Man: Brand New Day",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "watched": false,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt6320628",
+    "title": "Spider-Man: Far from Home",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzNhNTE0NWQtN2E1Ny00NjcwLTg1YTctMGY1NmMwODJmY2NmXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2250912",
+    "title": "Spider-Man: Homecoming",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODY2MTAzOTQ4M15BMl5BanBnXkFtZTgwNzg5MTE0MjI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt10872600",
+    "title": "Spider-Man: No Way Home",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmFiZGZjMmEtMTA0Ni00MzA2LTljMTYtZGI2MGJmZWYzZTQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0816692",
+    "title": "Interstellar",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt10366206",
+    "title": "John Wick: Chapter 4",
+    "year": "2023",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2Q2ZmI5ZjUtNWVhMC00YzJkLTlmYjMtY2RmZDhkNzEzYjZhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt6146586",
+    "title": "John Wick: Chapter 3 - Parabellum",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjdlNWFlZjEtM2U0NS00ZWU5LTk1M2EtZmQxNWFiZjk0MGM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt4425200",
+    "title": "John Wick: Chapter 2",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjE2NDkxNTY2M15BMl5BanBnXkFtZTgwMDc2NzE0MTI@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2911666",
+    "title": "John Wick",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTU2NjA1ODgzMF5BMl5BanBnXkFtZTgwMTM2MTI4MjE@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt2364582",
+    "title": "Agents of S.H.I.E.L.D.",
+    "year": "2013–2020",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkwODYyMjgzOV5BMl5BanBnXkFtZTgwODAzMTE5MjE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt20969586",
+    "title": "Thunderbolts*",
+    "year": "2025",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDIzNGUwZmYtODM0Yy00NjA3LTgxOGUtOTY0ZGM5MjBkM2I3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "watched": false,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0367594",
+    "title": "Charlie and the Chocolate Factory",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjcxMjg1Njg2NF5BMl5BanBnXkFtZTcwMjQ4NzMzMw@@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Family"
+    ],
+    "watched": true,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt5114356",
+    "title": "Legion",
+    "year": "2017–2019",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmM4NDNlYzctNDgxYi00OWU5LTg4NTctOWE2NzMyMjgxY2QwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt23112594",
+    "title": "VisionQuest",
+    "year": "2026",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2FlNjIxMDktMGYyZi00NjY3LWI4YjctYTcxNzc2MDUwYjZmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-06"
+  },
+  {
+    "id": "tt0472043",
+    "title": "Apocalypto",
+    "year": "2006",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzJkNzI3ZmEtZmRhOS00YTM1LWI3OTAtZmVjZmNkODIxNmFmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": true,
+    "added": "2026-11-05"
+  },
+  {
+    "id": "tt1201607",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": "2011",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTA1Mzc2N2ItZWRiNS00MjQzLTlmZDQtMjU0NmY1YWRkMGQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0926084",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ2OTE1Mjk0N15BMl5BanBnXkFtZTcwODE3MDAwNA@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0417741",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "year": "2009",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzU3NDg4NTAyNV5BMl5BanBnXkFtZTcwOTg2ODg1Mg@@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0373889",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "year": "2007",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWJmM2M1YzItMjY1Ni00YzRmLTg5YWYtNDFmNTJjNzQ0ODkyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0330373",
+    "title": "Harry Potter and the Goblet of Fire",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTIzNzUzOTk2NV5BMl5BanBnXkFtZTYwNTI4MDg2._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0304141",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "year": "2004",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTY4NTIwODg0N15BMl5BanBnXkFtZTcwOTc0MjEzMw@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0241527",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "year": "2001",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTU1MzgyMDMtMzBlZS00YzczLThmYWEtMjU3YmFlOWEyMjE1XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0295297",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "year": "2002",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGJhM2M2MWYtZjIzMC00MDZmLThkY2EtOWViMDhhYjRhMzk4XkEyXkFqcGc@._V1_QL75_UY562_CR6,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt38773219",
+    "title": "Ebenezer: A Christmas Carol",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "genres": [
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt28996126",
+    "title": "Nobody 2",
+    "year": "2025",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWViZjhjYjQtZDI1MC00MWMyLTlhZTktNmIzY2Y0ZWVkMWFhXkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Action",
       "Comedy",
       "Crime"
     ],
     "watched": false,
-    "added": "2026-12-19"
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt7888964",
+    "title": "Nobody",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmIzOWViNDEtOWRiZS00ZWM4LWFiMmEtNGJjMmQ3NTIxN2U0XkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt15047880",
+    "title": "Disclosure Day",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDVkYjkxMzMtZjEzYS00N2ZmLTg1YzQtN2NiNmQwYTkxNzhiXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Mystery",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt6263850",
+    "title": "Deadpool & Wolverine",
+    "year": "2024",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTk5ODY0MmQtMzA3Ni00NGY1LThiYzItZThiNjFiNDM4MTM3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt5463162",
+    "title": "Deadpool 2",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGY3N2ZhYmMtYTlmYi00ZWIzLWJiZWMtMjgxMjljYTk3MDAwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1431045",
+    "title": "Deadpool",
+    "year": "2016",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzY3ZWU5NGQtOTViNC00ZWVmLTliNjAtNzViNzlkZWQ4YzQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt28014327",
+    "title": "Mayday",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2VmYWEzM2UtODNjZi00YTk1LWEzZjEtNzY4OGU0YTdkNmJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt9288030",
+    "title": "Reacher",
+    "year": "2022–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmE0YTA3MTItMjhiNC00MGQ3LTllZDktNGNiZWY1OWFmNmM1XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1877830",
+    "title": "The Batman",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Mystery"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt34890576",
+    "title": "Clayface",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Horror",
+      "Sci-Fi",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt30825738",
+    "title": "Star Wars: The Mandalorian and Grogu",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjRkYzAzNjktZmRhMy00NjRiLWE0OTMtYmRmMTE5NDkzY2NlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Family"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt8111088",
+    "title": "The Mandalorian",
+    "year": "2019–2023",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjgxZGM0OWUtZGY1MS00MWRmLTk2N2ItYjQyZTI1OThlZDliXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt10826054",
+    "title": "Masters of the Universe: Revelation",
+    "year": "2021",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTcwZDZmMmQtNTJiNi00NGZlLTljOGItZjFkMzgzZGI3ZDY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt27052533",
+    "title": "Masters of the Universe: Revolution",
+    "year": "2024",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWE0NDY3YTMtMDQ4NS00ZmFmLWJhNzQtMzZmNmE1OTY0ODhlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0427340",
+    "title": "Masters of the Universe",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTJjYTFkM2EtZjBmNy00OTk2LTg0NTAtNzYxYzlmNjhkMzQ5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt12042730",
+    "title": "Project Hail Mary",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt33978029",
+    "title": "Ready or Not 2: Here I Come",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTM3N2EyMTEtNDhkMi00ZjNiLWI0MWUtOGViMjExODY3YTJhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt7798634",
+    "title": "Ready or Not",
+    "year": "2019",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTViMDA4YjgtZDQ4NC00ZDk2LTg0MWItOTc4MTkwMmVkZWRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "genres": [
+      "Comedy",
+      "Horror",
+      "Mystery"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0112159",
+    "title": "Neon Genesis Evangelion",
+    "year": "1995–1996",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjZjZGI3ZDQtODNmZC00NjE0LTlmYTUtOTljMWI2YjNmMTQ0XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt2012616",
+    "title": "Motor City",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGFmNTJkNzctNDc2Zi00ZWMxLWIzNzktNDQxMzU3ZGVkZTRjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1856101",
+    "title": "Blade Runner 2049",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1667353",
+    "title": "Mirror Mirror",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjA5Mzk2MDUyM15BMl5BanBnXkFtZTcwODYzOTAyNw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt18270542",
+    "title": "Ray Gunn",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTE5OTkyYzYtOWVmZS00Y2E2LTk2NmMtZmE4Y2NkYTI2M2ZmXkEyXkFqcGc@._V1_.jpg",
+    "genres": [
+      "Animation",
+      "Family",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt15239678",
+    "title": "Dune: Part Two",
+    "year": "2024",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1160419",
+    "title": "Dune",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt2017109",
+    "title": "Banshee",
+    "year": "2013–2016",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkzNTA1MDI5M15BMl5BanBnXkFtZTcwNTY3NjAwOQ@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt16358384",
+    "title": "Tulsa King",
+    "year": "2022–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWQ2ZmFjM2UtZDI3My00ZWJiLWFlZTQtOWI4OGFiMmMzNWZiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt32338669",
+    "title": "Mutiny",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTVjMjVlZjktZTg1Zi00ZDdmLTk1ODItNDE1Y2I4MTg1MDQ0XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt10545296",
+    "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
+    "year": "2023",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDk2YjNhYzEtYzg2ZC00OWEwLWJhYzgtMGUzMWVjNDFmYzI5XkEyXkFqcGc@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1951266",
+    "title": "The Hunger Games: Mockingjay - Part 2",
+    "year": "2015",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjQzNDI2NTU1Ml5BMl5BanBnXkFtZTgwNTAyMDQ5NjE@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1951265",
+    "title": "The Hunger Games: Mockingjay - Part 1",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcxNDI2NDAzNl5BMl5BanBnXkFtZTgwODM3MTc2MjE@._V1_QL75_UX380_CR0,8,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1951264",
+    "title": "The Hunger Games: Catching Fire",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTAyMjQ3OTAxMzNeQTJeQWpwZ15BbWU4MDU0NzA1MzAx._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Romance"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1392170",
+    "title": "The Hunger Games",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWI1OGM4YjQtNmIxNi00YmE2LWJkNTAtY2Q0YjU4NTI5NWQyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt12324366",
+    "title": "Percy Jackson and the Olympians",
+    "year": "2023–",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTI3YmIzNzYtOTcwNy00ZTZiLTg5NmQtMTUyNGY1ZWVmZDJiXkEyXkFqcGc@._V1_QL75_UY562_CR37,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Family"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1854564",
+    "title": "Percy Jackson: Sea of Monsters",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGMyZTI2MjUtODEzMi00M2JlLWEwZGEtYWE5MmY5OWNkYTRjXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0814255",
+    "title": "Percy Jackson & the Olympians: The Lightning Thief",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDE4M2ZiYzEtODJiZC00NmI1LWFlNTgtOGJlNTY3NmExYWNjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt36586020",
+    "title": "Other Mommy",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWU2MzZlNmItYzVmYi00Y2Y4LWI4NTktNTg3NDE0MGE5NGRkXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Horror"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt27165187",
+    "title": "The End of Oak Street",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDQ1MDhmZWQtNjdhOS00MGE0LTkxMTItN2Q4NjIyYzUzZmRlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Mystery"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0475944",
+    "title": "The Covenant",
+    "year": "2006",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjI1MTM1OTEwMV5BMl5BanBnXkFtZTcwODYzNzUzMQ@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Horror"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt2005151",
+    "title": "War Dogs",
+    "year": "2016",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjEyNzQ0NzM4MV5BMl5BanBnXkFtZTgwMDI0ODM2OTE@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Biography",
+      "Comedy",
+      "Crime"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt2381991",
+    "title": "The Huntsman: Winter's War",
+    "year": "2016",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjY0YTM4ZTAtZjliYS00YzgwLTg0NWEtYzgwNWViMTNiOTQ1XkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1735898",
+    "title": "Snow White and the Huntsman",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2JjYWUyZjUtMDg3OS00MGIyLTgyN2QtYjIyY2VlYzViYThlXkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0830298",
+    "title": "Fantastic Four: World's Greatest Heroes",
+    "year": "2006–2010",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGEzYTMzMTgtNWNmZi00ZDFlLWIxNmEtNmRjYTFjYTA1Y2QxXkEyXkFqcGc@._V1_SX300.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Family"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt10676052",
+    "title": "The Fantastic Four: First Steps",
+    "year": "2025",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGM5MzA3MDAtYmEwMi00ZDNiLTg4MDgtMTZjOTc0ZGMyNTIwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0486576",
+    "title": "Fantastic Four: Rise of the Silver Surfer",
+    "year": "2007",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmZmMTU0OGQtOWRmNS00ZjA1LWJkM2EtYmUwNGEzMjIyZDM1XkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0120667",
+    "title": "Fantastic Four",
+    "year": "2005",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjY2YmZmMzUtZWY5Mi00MzI3LTljOTgtYTMwMWY1ODI5ZWY5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0293429",
+    "title": "Mortal Kombat",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmRmN2I5M2EtNDA1Ny00N2ZmLWE3YWYtMjQ1NTFjY2Q4NWM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt14901058",
+    "title": "Mortal Kombat Legends: Battle of the Realms",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzE5OTNhMDktOGIxOC00NmQ2LWE5MTMtMjdmNjExNzQyOGNiXkEyXkFqcGc@._V1_QL75_UY562_CR54,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt9580138",
+    "title": "Mortal Kombat Legends: Scorpion's Revenge",
+    "year": "2020",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDk3NTA2MTQtNDAyYS00YTI2LWEwZWItNGJjNjk4MjRlMjhhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt17490712",
+    "title": "Mortal Kombat II",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTg2YWNkN2EtMzc1Ny00ZTBhLWFmYTItMmMyNzhjNjhhNmVhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt32333324",
+    "title": "Batman: Knightfall - Part 1: Knightfall",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTY3YWIzYzYtZDk2My00YjFjLWE2OTctNWVhOTU3ZDQ2YTU0XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt4123432",
+    "title": "Fantastic Beasts: The Secrets of Dumbledore",
+    "year": "2022",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjJmNDc3NTMtZjU4Yy00N2FkLTljYWEtMGZlOTA4ODcwNTc3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt4123430",
+    "title": "Fantastic Beasts: The Crimes of Grindelwald",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGIyZjk5ODctNDg3MC00YTgyLThmYTAtNjZkNzk4Y2JhMDRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt3183660",
+    "title": "Fantastic Beasts and Where to Find Them",
+    "year": "2016",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMxOTM1OTI4MV5BMl5BanBnXkFtZTgwODE5OTYxMDI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Adventure",
+      "Family",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt2741602",
+    "title": "The Blacklist",
+    "year": "2013–2023",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDk4MGU4NTItNDMyMC00NjQ0LWFlMWUtYzJlMTM1M2M2ZTU3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt7569592",
+    "title": "Chilling Adventures of Sabrina",
+    "year": "2018–2020",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTQyMDYwNDMyOV5BMl5BanBnXkFtZTgwMjM4NTIzNjM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Horror"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt32268691",
+    "title": "Onslaught",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTNkNGZjOWItNTQ1Yy00ZGE4LWFhOTUtNmQyNDk1OTNkMTljXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1872181",
+    "title": "The Amazing Spider-Man 2",
+    "year": "2014",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTA5NDYxNTg0OV5BMl5BanBnXkFtZTgwODE5NzU1MTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0948470",
+    "title": "The Amazing Spider-Man",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMyOTM4MDMxNV5BMl5BanBnXkFtZTcwNjIyNzExOA@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt30460310",
+    "title": "Spider-Noir",
+    "year": "2026",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjU3NjEwNTItMzc1Mi00Y2QyLTljNDItOTQ4YjU4NjZjN2EyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Crime"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt6920084",
+    "title": "Resident Evil: Welcome to Raccoon City",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDA5MTZlZDEtYzhiYi00MWIyLWI1NWMtNTA0OGY4NWI5ZGVlXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt2592614",
+    "title": "Resident Evil: The Final Chapter",
+    "year": "2017",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc0Mzc2OTQ0Ml5BMl5BanBnXkFtZTgwOTQ5MjE4MDI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1855325",
+    "title": "Resident Evil: Retribution",
+    "year": "2012",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGJhZTNlNmYtN2YwNi00OWQwLThhNTUtY2NlOTYwZTQ5ZjNiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1220634",
+    "title": "Resident Evil: Afterlife",
+    "year": "2010",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTgyZmNmNjctMTdlNC00NjEzLWIwZjAtYzRmNGQzYWIzOGFmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0432021",
+    "title": "Resident Evil: Extinction",
+    "year": "2007",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzk4YjU4ZTItNTYwNi00ZjZkLTlhMzEtODkyMWEwN2JkN2Q4XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0318627",
+    "title": "Resident Evil: Apocalypse",
+    "year": "2004",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc1NTUxMzk0Nl5BMl5BanBnXkFtZTcwNDQ1MDIzMw@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0120804",
+    "title": "Resident Evil",
+    "year": "2002",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmI3YjJkN2ItY2ZmYS00Y2JhLTk2YTQtYzE5YWU5ODI1MzJmXkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Horror",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1677720",
+    "title": "Ready Player One",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzVkMTgzODQtMWIwZC00NzE4LTgzZjYtMzAwM2I5OGZhNjE4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt13930822",
+    "title": "Tomb Raider: The Legend of Lara Croft",
+    "year": "2024–2025",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWZmYmUyMWEtNjM4MC00MTIyLWI0MzMtYTJhMTU5NTBjZWUxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Adventure"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0325703",
+    "title": "Lara Croft: Tomb Raider - The Cradle of Life",
+    "year": "2003",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjM4NzNiNDktOTlhMi00MjVkLTg0NGYtZTQ4MmVmMDNiY2ZlXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt0146316",
+    "title": "Lara Croft: Tomb Raider",
+    "year": "2001",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjcxYzIyZWItZWRiOS00ODliLWI3ZTEtZTA4NTg4OGQwZDY1XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1365519",
+    "title": "Tomb Raider",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTIwNWU2NTEtMDQ0Yi00MjFkLThhN2UtMjJhOGVjN2UyYzFkXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt2557478",
+    "title": "Pacific Rim: Uprising",
+    "year": "2018",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjI3Nzg0MTM5NF5BMl5BanBnXkFtZTgwOTE2MTgwNTM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-11-04"
+  },
+  {
+    "id": "tt1663662",
+    "title": "Pacific Rim",
+    "year": "2013",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTY3MTI5NjQ4Nl5BMl5BanBnXkFtZTcwOTU1OTU0OQ@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": true,
+    "added": "2026-11-04"
   }
 ]
