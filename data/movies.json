@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt13668894",
+    "title": "The Book of Boba Fett",
+    "year": "2021–2022",
+    "type": "series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2JlY2NkOWItYjAyZS00Yzc5LWE4ZWEtMGY2NzBlZDkzNjYzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "watched": false,
+    "added": "2026-12-26"
+  },
+  {
     "id": "tt0338348",
     "title": "The Polar Express",
     "year": "2004",
