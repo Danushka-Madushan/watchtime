@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt38807532",
+    "title": "Batman Knightfall Part 2: Knightquest",
+    "year": "2026",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjI4ZWM0NjgtZGQzZi00YzEzLWI5YjAtY2U5MTdjN2U3NGE3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Crime"
+    ],
+    "watched": false,
+    "added": "2027-01-01"
+  },
+  {
     "id": "tt14324650",
     "title": "Batman: The Long Halloween, Part One",
     "year": "2021",
