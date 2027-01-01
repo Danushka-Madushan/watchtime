@@ -1,5 +1,19 @@
 [
   {
+    "id": "tt14324650",
+    "title": "Batman: The Long Halloween, Part One",
+    "year": "2021",
+    "type": "movie",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzQ2NTY5YmUtMjQ2Yi00NzhhLWI4OGItNTIxNTVkZGE0ZGIwXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "genres": [
+      "Animation",
+      "Action",
+      "Crime"
+    ],
+    "watched": false,
+    "added": "2027-01-01"
+  },
+  {
     "id": "tt14402926",
     "title": "Batman: The Long Halloween, Part Two",
     "year": "2021",
